@@ -1,0 +1,17 @@
+{
+  "name": "mono-studio",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "MONO Studio — a private, browser-based workspace for audio conversion, metadata and artwork.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check ffmpeg-worker-bridge.js",
+    "lint": "node --check server.js && node --check ffmpeg-worker-bridge.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
